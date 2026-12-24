@@ -1,5 +1,7 @@
 # Aggrete
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aggrete-aggrete-47bdc35e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aggrete-aggrete-47bdc35e)
+
 [![PyPI version](https://img.shields.io/pypi/v/aggrete)](https://pypi.org/project/aggrete/)
 [![Python versions](https://img.shields.io/pypi/pyversions/aggrete)](https://pypi.org/project/aggrete/)
 [![License](https://img.shields.io/pypi/l/aggrete)](https://github.com/aggrete/aggrete/blob/main/LICENSE)
